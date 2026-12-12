@@ -1,0 +1,8 @@
+{
+  "scope": "读取 TZif 第一段的显式 32 位 Unix 时间转换记录；超范围返回失败。未解析 64 位扩展、闰秒或未来 POSIX 规则。",
+  "domain": "构造一条冬夏令时切换，枚举 -8..7 秒与 0..1 两种类型索引。",
+  "mutant": [
+    "        if stamp <= unix { active = typ; } }",
+    "        if stamp < unix { active = typ; } }"
+  ]
+}
